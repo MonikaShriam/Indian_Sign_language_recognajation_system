@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text to Sign Language</title>
+    <link rel="stylesheet" href="/static/css/text_To_ISL.css">
+    <script defer src="/static/js/scripts.js"></script>
+</head>
+
+<body>
+    <section class="navbar-section">
+        <nav>
+            <div class="logo">
+                <a href="/">ISL</a>
+            </div>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/about">About</a>
+                <a href="/text">Text</a>
+                <a href="/camera">Camera</a>
+            </div>
+        </nav>
+    </section>
+
+    <p style="font-family:'Georgia';font-size: 2rem;text-align: center;margin: 50px 0 0 0px ; color: beige;">
+        Text to Sign Language
+    </p>
+
+    <section class="body-section">
+        <div class="container">
+            <div class="row-section">
+                <div class="input-section">
+                    <label for="inputText">Enter Text :</label><br>
+                    <textarea id="inputText" rows="2" cols="50" placeholder="Enter text to translate"></textarea>
+                </div>
+                <div class="translate">
+                    <button id="startBtn" class="convert-btn">Start</button>
+                    <button id="stopBtn" class="convert-btn">Stop</button>
+                </div>
+            </div>
+
+            <!-- Updated Output Section -->
+            <div class="row-section">
+                <div class="output-section">
+                    <label for="outputImages">Output:</label><br>
+                    <div id="outputTextArea" class="output-images" style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; height: 300px; overflow-y: auto;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

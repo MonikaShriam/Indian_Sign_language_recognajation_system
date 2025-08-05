@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+
+<body>
+    <section class="navbar-section">
+        <nav>
+            <div class="logo">
+                <a href="/">ISL</a>
+            </div>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/about">About</a>
+                <a href="/text">Text</a>
+                <a href="/camera">Camera</a>
+            </div>
+            <!-- <button class="signup-btn">Sign Up</button> -->
+        </nav>
+    </section>
+
+    <section class="main">
+        <div class="main-body">
+            <div class="content-row">
+                <div id="image-container">
+                    <img src="/static/images/home.png" alt="hello" width="50%" height="auto">
+                </div>
+                <div class="text-container">
+                    <marquee behavior="scroll" direction="up">
+                        <p>Indian Sign Language</p>
+                    </marquee>
+                </div>
+            </div>
+            <div id="button-container" style="display: none;">
+                <a href="/text"><button id="translateBtn" class="convert-btn">TEXT</button></a>
+                <br>
+                <a href="/camera"><button id="translateBtn" class="convert-btn">Camera</button></a>
+            </div>
+        </div>
+    </section>
+
+    <script src="/static/js/script.js"></script>
+
+</body>
+
+</html>

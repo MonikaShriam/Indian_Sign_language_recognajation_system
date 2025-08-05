@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign</title>
+    <link rel="stylesheet" href="/static/css/ISL_To_Text.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+
+<body>
+    <!-- Navbar Section -->
+    <section class="navbar-section">
+        <nav>
+            <div class="logo">
+                <a href="/">ISL</a>
+            </div>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/about">About</a>
+                <a href="/text">Text</a>
+                <a href="/camera">Camera</a>
+            </div>
+            <!-- <button class="signup-btn">Sign Up</button> -->
+        </nav>
+    </section>
+
+        <!-- Main Container -->
+    <div class="container">
+        <!-- Left Section: Camera Feed -->
+        <div class="camera-section">
+            <video id="camera-stream" autoplay></video>
+        </div>
+
+        <!-- Middle Section: Buttons -->
+        <div class="button-section">
+            <button id="capture-btn">Capture</button>
+            <button id="space-btn">Space</button>
+        </div>
+
+        <!-- Right Section: Output -->
+        <div class="output-section">
+            <p>Predictions:</p>
+            <textarea id="output-text" readonly></textarea>
+        </div>
+    </div>
+
+    <script src="/static/js/camera.js"></script>
+</body>
+
+</html>
